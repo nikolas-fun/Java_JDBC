@@ -11,6 +11,8 @@ public class Person {
         this.age = age;
     }
 
+    public Person() {}
+
     public long getId() {
         return id;
     }
@@ -19,6 +21,17 @@ public class Person {
 
     public int getAge() {return age;}
 
+    public void setId(long id) {
+        this.id = id;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
 
     @Override
     public String toString() {
